@@ -1,0 +1,80 @@
+.status-board {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.ticket-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  width: 150px;
+}
+
+.ticket-info.completed {
+  background-color: #e0f7e9; /* light green */
+}
+
+.ticket-info.in-progress {
+  background-color: #fff4e5; /* light orange */
+}
+
+.ticket-info.failed {
+  background-color: #fde0e0; /* light red */
+}
+
+.status-image {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 8px;
+}
+
+.ticket-count {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 5px;
+  color: #333;
+}
+/* Container for Add Ticket buttons */
+.add-ticket-buttons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Style buttons to match ticket cards */
+.add-ticket-buttons button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+/* Hover effect like ticket cards */
+.add-ticket-buttons button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  opacity: 0.9;
+}
+
+/* Match card colors by status */
+.add-ticket-buttons button.completed {
+  background-color: #e0f7e9;
+  color: #2a7f54;
+}
+
+.add-ticket-buttons button.in-progress {
+  background-color: #fff4e5;
+  color: #b65a00;
+}
+
+.add-ticket-buttons button.failed {
+  background-color: #fde0e0;
+  color: #a00000;
+}
+
+
